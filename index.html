@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Contraseñas Seguras</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: #1c1c1c;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+      width: 350px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #6FE5F2;
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    input[type="number"] {
+      width: 60px;
+      padding: 5px;
+      border-radius: 5px;
+      border: none;
+      margin-bottom: 10px;
+    }
+
+    label {
+      display: block;
+      margin: 5px 0;
+      font-size: 14px;
+    }
+
+    button {
+      background: #FF69B4;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      margin-top: 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #6FE5F2;
+      color: #000;
+    }
+
+    #output {
+      margin-top: 15px;
+      padding: 10px;
+      background: #2c2c2c;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 16px;
+      word-wrap: break-word;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔑 Generador de Contraseñas</h1>
+
+    <label for="length">Longitud:</label>
+    <input type="number" id="length" min="4" max="32" value="12">
+
+    <label><input type="checkbox" id="uppercase" checked> Incluir Mayúsculas</label>
+    <label><input type="checkbox" id="numbers" checked> Incluir Números</label>
+    <label><input type="checkbox" id="symbols" checked> Incluir Símbolos</label>
+
+    <button onclick="generatePassword()">Generar</button>
+
+    <div id="output">Aquí aparecerá tu contraseña</div>
+  </div>
+
+  <script>
+    function generatePassword() {
+      const length = document.getElementById("length").value;
+      const uppercase = document.getElementById("uppercase").checked;
+      const numbers = document.getElementById("numbers").checked;
+      const symbols = document.getElementById("symbols").checked;
+
+      let chars = "abcdefghijklmnopqrstuvwxyz";
+      if (uppercase) chars += "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+      if (numbers) chars += "0123456789";
+      if (symbols) chars += "!@#$%^&*()_+-=[]{};:,.<>?";
+
+      let password = "";
+      for (let i = 0; i < length; i++) {
+        password += chars.charAt(Math.floor(Math.random() * chars.length));
+      }
+
+      document.getElementById("output").textContent = password;
+    }
+  </script>
+</body>
+</html>

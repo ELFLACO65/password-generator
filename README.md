@@ -13,11 +13,6 @@ Ideal para demostrar conocimientos de programación web frontend y lógica bási
 
 ---
 
-## 🖥️ Demo
-👉 [Ver proyecto en GitHub Pages](https://elflaco65.github.io/password-generator/)
-
----
-
 ## 📂 Tecnologías utilizadas
 - **HTML5**
 - **CSS3**
@@ -28,6 +23,6 @@ Ideal para demostrar conocimientos de programación web frontend y lógica bási
 ## 👨‍💻 Autor
 - **Miguel Carvajal (ELFLACO65)**
 - [GitHub](https://github.com/ELFLACO65)
-- [LinkedIn]([https://www.linkedin.com/in/TU-LINKEDIN](https://www.linkedin.com/in/miguel-carvajal-477264366/))
+- [LinkedIn](https://www.linkedin.com/in/miguel-carvajal-477264366/)
 
 ---
